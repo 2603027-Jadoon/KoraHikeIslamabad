@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Booking | KoraHike Islamabad</title>
+  <meta name="description" content="Contact KoraHike Islamabad in Sector F-6/3 to reserve guided Margalla Hills treks or camping equipment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">KoraHike Islamabad</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Trails &amp; Gear</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center">
+            <a href="services.html#calculator" class="btn btn-accent">Estimate Trek</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="section-eyebrow">Trailhead Reservations</p>
+        <h1 class="page-title">Plan Your Trail or Reserve Gear</h1>
+        <p class="lead-copy mb-0">Reach our Sector F-6/3 desk for weekend group slots, student hiking trips, or daily equipment pickups.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="row g-5 align-items-stretch">
+          <div class="col-lg-5 d-flex flex-column gap-4">
+            <article class="surface-panel p-4">
+              <h2 class="h5 mb-3">Trailhead Hub Details</h2>
+              <ul class="contact-info-list mb-0">
+                <li>
+                  <strong>Address</strong>
+                  <span>Trailhead Hub, Street 4, Sector F-6/3, Margalla Road, Islamabad</span>
+                </li>
+                <li>
+                  <strong>Phone</strong>
+                  <span>+92-51-555-0194</span>
+                </li>
+                <li>
+                  <strong>Email &amp; Domain</strong>
+                  <span>hello@korahike.pk · www.korahike.pk</span>
+                </li>
+                <li>
+                  <strong>Opening Hours</strong>
+                  <span>Sat – Thu: 6:00 AM – 8:00 PM<br>Fri (Sunrise Treks): 5:30 AM – 12:00 PM</span>
+                </li>
+              </ul>
+            </article>
+
+            <div class="surface-panel p-2 flex-grow-1 map-container">
+              <iframe
+                title="Margalla Hills Trail 3 and Sector F-6 Islamabad Map"
+                src="https://www.google.com/maps?q=Margalla+Hills+Trail+3+Islamabad&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <article class="surface-panel p-4 p-md-5 h-100">
+              <h2 class="h4 mb-2">Send a Trek or Gear Inquiry</h2>
+              <p class="small body-muted mb-4">Fields marked with * are required. Our coordinator responds within 24 hours.</p>
+
+              <div id="formAlertContainer" aria-live="polite"></div>
+
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label">Full Name *</label>
+                    <input type="text" class="form-control" id="fullName" name="fullName" placeholder="e.g. Ayesha Tariq" required>
+                    <div class="field-error" id="nameError"></div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="emailAddress" class="form-label">Email Address *</label>
+                    <input type="email" class="form-control" id="emailAddress" name="emailAddress" placeholder="you@example.com" required>
+                    <div class="field-error" id="emailError"></div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="phoneNumber" class="form-label">Phone Number</label>
+                    <input type="tel" class="form-control" id="phoneNumber" name="phoneNumber" placeholder="+92-300-0000000">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="experienceLevel" class="form-label">Experience Level</label>
+                    <select class="form-select" id="experienceLevel" name="experienceLevel">
+                      <option value="Beginner">Beginner (First few hikes)</option>
+                      <option value="Intermediate">Intermediate (Trail 3 / 5 regular)</option>
+                      <option value="Experienced">Experienced (Ridge &amp; overnight camps)</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="groupSize" class="form-label">Group Size</label>
+                    <input type="number" class="form-control tabular-num" id="groupSize" name="groupSize" min="1" max="30" value="2">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="preferredDate" class="form-label">Preferred Trek Date</label>
+                    <input type="date" class="form-control" id="preferredDate" name="preferredDate">
+                  </div>
+                  <div class="col-12">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <label for="messageText" class="form-label mb-1">Message &amp; Trail Choice *</label>
+                      <span class="small body-muted tabular-num" id="charCounter">0 / 300 characters</span>
+                    </div>
+                    <textarea class="form-control" id="messageText" name="messageText" rows="4" maxlength="300" placeholder="Tell us which trail or gear kit you want to reserve..." required></textarea>
+                    <div class="field-error" id="messageError"></div>
+                  </div>
+                  <div class="col-12 mt-3">
+                    <button type="submit" class="btn btn-accent px-4 py-2">Submit Inquiry</button>
+                  </div>
+                </div>
+              </form>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-lg-5">
+          <h2 class="footer-brand">KoraHike Islamabad</h2>
+          <p class="footer-text">Guided Margalla Hills hikes, outdoor workshops, and inspected camping gear rentals committed to Leave-No-Trace exploration.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About &amp; Guides</a></li>
+            <li><a href="services.html">Trails &amp; Gear</a></li>
+            <li><a href="gallery.html">Trail Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h3 class="footer-heading">Trailhead Hub</h3>
+          <p class="footer-text mb-1">Street 4, Sector F-6/3, Margalla Road, Islamabad</p>
+          <p class="footer-text mb-1">+92-51-555-0194 · hello@korahike.pk</p>
+          <p class="footer-text mb-0">Sat–Thu: 6:00 AM – 8:00 PM · Fri: 5:30 AM – 12:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <p class="mb-0">&copy; <span id="currentYear">2026</span> KoraHike Islamabad. All rights reserved.</p>
+        <p class="mb-0">Sector F-6/3 · Margalla Hills</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTopBtn" class="btn btn-forest back-to-top" type="button" aria-label="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
