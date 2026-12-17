@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trails &amp; Gear | KoraHike Islamabad</title>
+  <meta name="description" content="Explore six Margalla Hills guided hikes and camping gear rentals with transparent PKR pricing and an interactive cost calculator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">KoraHike Islamabad</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="services.html">Trails &amp; Gear</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center">
+            <a href="#calculator" class="btn btn-accent">Estimate Trek</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="section-eyebrow">Guided Expeditions &amp; Equipment</p>
+        <h1 class="page-title">Margalla Trails &amp; Gear Rentals</h1>
+        <p class="lead-copy mb-0">Filter by difficulty or equipment type, compare trail specs in the rate table, and calculate your exact trip budget below.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
+          <div class="filter-bar" role="group" aria-label="Filter trails and gear">
+            <button type="button" class="btn btn-filter active" data-filter="all">All</button>
+            <button type="button" class="btn btn-filter" data-filter="easy">Easy</button>
+            <button type="button" class="btn btn-filter" data-filter="moderate">Moderate</button>
+            <button type="button" class="btn btn-filter" data-filter="challenging">Challenging</button>
+            <button type="button" class="btn btn-filter" data-filter="gear">Gear</button>
+          </div>
+          <p class="mb-0 small body-muted">Showing <span id="visibleCount" class="tabular-num">6</span> of 6 offerings</p>
+        </div>
+
+        <div class="row g-4" id="servicesGrid">
+          <div class="col-md-6 col-lg-4 service-item" data-category="moderate">
+            <article class="card trail-card h-100">
+              <div class="media-frame card-img-wrap">
+                <img src="images/trail3-sunrise.jpg" class="card-img-top" alt="Trail 3 ridge trail overlooking morning mist" loading="lazy">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-warning">Moderate</span>
+                  <span class="small body-muted tabular-num">5.4 km · 3.5 hrs</span>
+                </div>
+                <h2 class="h5 card-title">Trail 3 &amp; Pir Sohawa Sunrise Trek</h2>
+                <p class="card-text flex-grow-1">Early morning ridge climb reaching the stone viewpoint with paced rest breaks and guide support.</p>
+                <div class="card-footer-row pt-3 mt-3">
+                  <span class="price-tag">PKR 1,800</span>
+                  <button type="button" class="btn btn-sm btn-outline-forest view-specs-btn" data-title="Trail 3 & Pir Sohawa Sunrise Trek" data-difficulty="Moderate" data-price="PKR 1,800 per hiker" data-included="Certified front and sweep guide, trailhead orientation, route map, wilderness first-aid kit." data-bring="Gripped sneakers or hiking shoes, 1.5L water bottle, light windbreaker.">View Specs</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="easy">
+            <article class="card trail-card h-100">
+              <div class="media-frame card-img-wrap">
+                <img src="images/trail5-stream.jpg" class="card-img-top" alt="Trail 5 stream crossing surrounded by forest trees" loading="lazy">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-success">Easy</span>
+                  <span class="small body-muted tabular-num">4.0 km · 2.5 hrs</span>
+                </div>
+                <h2 class="h5 card-title">Trail 5 Stream &amp; Ridge Guided Walk</h2>
+                <p class="card-text flex-grow-1">Gentle shaded footpath following seasonal mountain streams; ideal for beginners and weekend groups.</p>
+                <div class="card-footer-row pt-3 mt-3">
+                  <span class="price-tag">PKR 1,500</span>
+                  <button type="button" class="btn btn-sm btn-outline-forest view-specs-btn" data-title="Trail 5 Stream & Ridge Guided Walk" data-difficulty="Easy" data-price="PKR 1,500 per hiker" data-included="Local naturalist guide, beginner pacing, hydration checkpoints, zero-waste snack pouch." data-bring="Comfortable athletic shoes, sun cap, reusable water flask.">View Specs</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="challenging">
+            <article class="card trail-card h-100">
+              <div class="media-frame card-img-wrap">
+                <img src="images/margalla-camp.jpg" class="card-img-top" alt="Dome tent illuminated at twilight on a Margalla ridge" loading="lazy">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-danger">Challenging</span>
+                  <span class="small body-muted tabular-num">7.2 km · Overnight</span>
+                </div>
+                <h2 class="h5 card-title">Margalla Stargazing &amp; Ridge Camp</h2>
+                <p class="card-text flex-grow-1">Late-afternoon ridge ascent to a designated clearing with hot chai, lantern setup, and morning descent.</p>
+                <div class="card-footer-row pt-3 mt-3">
+                  <span class="price-tag">PKR 3,200</span>
+                  <button type="button" class="btn btn-sm btn-outline-forest view-specs-btn" data-title="Margalla Stargazing & Ridge Camp" data-difficulty="Challenging" data-price="PKR 3,200 per hiker" data-included="Experienced night guide, campsite briefing, warm kahwa/chai kettle, emergency beacon." data-bring="Warm fleece layer, sleeping bag (or rent one), headlamp, 2L water.">View Specs</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="gear">
+            <article class="card trail-card h-100">
+              <div class="media-frame card-img-wrap">
+                <img src="images/margalla-camp.jpg" class="card-img-top" alt="Two-person waterproof alpine dome tent setup" loading="lazy">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-secondary">Gear Rental</span>
+                  <span class="small body-muted tabular-num">2-Person · 2.4 kg</span>
+                </div>
+                <h2 class="h5 card-title">2-Person Waterproof Dome Tent</h2>
+                <p class="card-text flex-grow-1">Seam-sealed rainfly dome tent with aluminum poles, groundsheet, and 5-minute quick pitch clip system.</p>
+                <div class="card-footer-row pt-3 mt-3">
+                  <span class="price-tag">PKR 1,200 / day</span>
+                  <button type="button" class="btn btn-sm btn-outline-forest view-specs-btn" data-title="2-Person Waterproof Dome Tent" data-difficulty="Gear Rental" data-price="PKR 1,200 per day" data-included="Tent body, rainfly, 8 stakes, fiberglass/aluminum poles, waterproof carry sleeve." data-bring="Valid CNIC or University ID at Sector F-6 pickup.">View Specs</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="gear">
+            <article class="card trail-card h-100">
+              <div class="media-frame card-img-wrap">
+                <img src="images/trekking-kit.jpg" class="card-img-top" alt="Daypack, collapsible trekking poles, headlamp, and flask" loading="lazy">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-secondary">Gear Rental</span>
+                  <span class="small body-muted tabular-num">4-Piece Kit</span>
+                </div>
+                <h2 class="h5 card-title">Trekking Poles, Headlamp &amp; Pack Kit</h2>
+                <p class="card-text flex-grow-1">Complete day-hike bundle with 22L ventilated pack, shock-absorbing poles, LED headlamp, and flask.</p>
+                <div class="card-footer-row pt-3 mt-3">
+                  <span class="price-tag">PKR 700 / day</span>
+                  <button type="button" class="btn btn-sm btn-outline-forest view-specs-btn" data-title="Trekking Poles, Headlamp & Pack Kit" data-difficulty="Gear Rental" data-price="PKR 700 per day" data-included="22L daypack, pair of adjustable trekking poles, 300-lumen headlamp, trail map." data-bring="Valid CNIC or Student ID for refundable rental slip.">View Specs</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="easy">
+            <article class="card trail-card h-100">
+              <div class="media-frame card-img-wrap">
+                <img src="images/pir-sohawa-ridge.jpg" class="card-img-top" alt="Hikers learning trail navigation along a stone mountain ridge" loading="lazy">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-success">Easy</span>
+                  <span class="small body-muted tabular-num">3.0 hrs · Group</span>
+                </div>
+                <h2 class="h5 card-title">Wilderness First-Aid &amp; Trail Basics</h2>
+                <p class="card-text flex-grow-1">Practical outdoor workshop covering blister care, heat hydration, trail etiquette, and basic map reading.</p>
+                <div class="card-footer-row pt-3 mt-3">
+                  <span class="price-tag">PKR 2,500</span>
+                  <button type="button" class="btn btn-sm btn-outline-forest view-specs-btn" data-title="Wilderness First-Aid & Trail Basics Workshop" data-difficulty="Easy" data-price="PKR 2,500 per participant" data-included="3-hour hands-on field session, compact pocket bandage kit, printed Margalla safety guide." data-bring="Notebook, walking shoes, and 1L water.">View Specs</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-stone-tint">
+      <div class="container">
+        <div class="mb-4">
+          <p class="section-eyebrow">Quick Comparison</p>
+          <h2 class="section-heading">Trail Distance, Difficulty &amp; Rate Table</h2>
+        </div>
+        <div class="table-responsive surface-panel">
+          <table class="table table-hover align-middle mb-0">
+            <thead>
+              <tr>
+                <th scope="col">Offering</th>
+                <th scope="col">Level</th>
+                <th scope="col">Distance / Spec</th>
+                <th scope="col">Duration</th>
+                <th scope="col" class="text-end">Rate (PKR)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Trail 3 &amp; Pir Sohawa Sunrise Trek</td>
+                <td>Moderate</td>
+                <td class="tabular-num">5.4 km · +480 m gain</td>
+                <td class="tabular-num">3.5 hours</td>
+                <td class="text-end tabular-num">1,800</td>
+              </tr>
+              <tr>
+                <td>Trail 5 Stream &amp; Ridge Guided Walk</td>
+                <td>Easy</td>
+                <td class="tabular-num">4.0 km · +240 m gain</td>
+                <td class="tabular-num">2.5 hours</td>
+                <td class="text-end tabular-num">1,500</td>
+              </tr>
+              <tr>
+                <td>Margalla Stargazing &amp; Ridge Camp</td>
+                <td>Challenging</td>
+                <td class="tabular-num">7.2 km · +610 m gain</td>
+                <td class="tabular-num">Overnight</td>
+                <td class="text-end tabular-num">3,200</td>
+              </tr>
+              <tr>
+                <td>2-Person Waterproof Dome Tent</td>
+                <td>Gear Rental</td>
+                <td class="tabular-num">2.4 kg · Rainfly</td>
+                <td class="tabular-num">24 hours</td>
+                <td class="text-end tabular-num">1,200</td>
+              </tr>
+              <tr>
+                <td>Trekking Poles, Headlamp &amp; Pack Kit</td>
+                <td>Gear Rental</td>
+                <td class="tabular-num">22L Pack + Poles</td>
+                <td class="tabular-num">24 hours</td>
+                <td class="text-end tabular-num">700</td>
+              </tr>
+              <tr>
+                <td>Wilderness First-Aid &amp; Trail Basics</td>
+                <td>Easy</td>
+                <td class="tabular-num">Field + Trail 5 Loop</td>
+                <td class="tabular-num">3.0 hours</td>
+                <td class="text-end tabular-num">2,500</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator" class="section-pad">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <p class="section-eyebrow">Trip Budget Estimator</p>
+            <h2 class="section-heading">Calculate Your Trek &amp; Gear Cost</h2>
+            <p class="body-muted">Pick a guided trail, set your group size, and add optional camping or day-hike rentals. University ID holders receive a 10% group discount.</p>
+          </div>
+          <div class="col-lg-7">
+            <form id="trekCalculatorForm" class="surface-panel p-4 p-md-5">
+              <div class="row g-3">
+                <div class="col-md-7">
+                  <label for="calcPackage" class="form-label">Select Guided Trail or Workshop</label>
+                  <select id="calcPackage" class="form-select">
+                    <option value="1800">Trail 3 &amp; Pir Sohawa Sunrise (PKR 1,800/hiker)</option>
+                    <option value="1500">Trail 5 Stream Guided Walk (PKR 1,500/hiker)</option>
+                    <option value="3200">Margalla Stargazing &amp; Camp (PKR 3,200/hiker)</option>
+                    <option value="2500">Wilderness First-Aid Workshop (PKR 2,500/person)</option>
+                  </select>
+                </div>
+                <div class="col-md-5">
+                  <label for="calcHikers" class="form-label">Number of Hikers</label>
+                  <input type="number" id="calcHikers" class="form-control tabular-num" min="1" max="20" value="2">
+                </div>
+                <div class="col-md-6">
+                  <label for="calcTents" class="form-label">2-Person Tents (PKR 1,200 each)</label>
+                  <input type="number" id="calcTents" class="form-control tabular-num" min="0" max="10" value="0">
+                </div>
+                <div class="col-md-6">
+                  <label for="calcKits" class="form-label">Trekking Gear Kits (PKR 700 each)</label>
+                  <input type="number" id="calcKits" class="form-control tabular-num" min="0" max="20" value="1">
+                </div>
+                <div class="col-12 mt-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="calcStudentDiscount">
+                    <label class="form-check-label" for="calcStudentDiscount">
+                      Apply 10% Student ID Discount (on trail fees)
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="alert alert-success mt-4 mb-0" role="status" id="calcSummaryBox">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span>Trail Fees Subtotal</span>
+                  <strong id="calcTrailSubtotal" class="tabular-num">PKR 3,600</strong>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span>Gear Rentals</span>
+                  <strong id="calcGearSubtotal" class="tabular-num">PKR 700</strong>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span>Student Discount</span>
+                  <strong id="calcDiscountAmount" class="tabular-num">- PKR 0</strong>
+                </div>
+                <hr class="my-2">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-semibold">Estimated Total</span>
+                  <strong id="calcGrandTotal" class="fs-5 tabular-num">PKR 4,300</strong>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="specsModal" tabindex="-1" aria-labelledby="specsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title h5" id="specsModalLabel">Package Details</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="small body-muted mb-1" id="specsModalMeta"></p>
+          <p class="fw-semibold mb-3" id="specsModalPrice"></p>
+          <p class="mb-2"><strong>What is included:</strong> <span id="specsModalIncluded"></span></p>
+          <p class="mb-0"><strong>What to bring:</strong> <span id="specsModalBring"></span></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-forest" data-bs-dismiss="modal">Close</button>
+          <a href="contact.html" class="btn btn-accent">Book This Package</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-lg-5">
+          <h2 class="footer-brand">KoraHike Islamabad</h2>
+          <p class="footer-text">Guided Margalla Hills hikes, outdoor workshops, and inspected camping gear rentals committed to Leave-No-Trace exploration.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About &amp; Guides</a></li>
+            <li><a href="services.html">Trails &amp; Gear</a></li>
+            <li><a href="gallery.html">Trail Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h3 class="footer-heading">Trailhead Hub</h3>
+          <p class="footer-text mb-1">Street 4, Sector F-6/3, Margalla Road, Islamabad</p>
+          <p class="footer-text mb-1">+92-51-555-0194 · hello@korahike.pk</p>
+          <p class="footer-text mb-0">Sat–Thu: 6:00 AM – 8:00 PM · Fri: 5:30 AM – 12:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <p class="mb-0">&copy; <span id="currentYear">2026</span> KoraHike Islamabad. All rights reserved.</p>
+        <p class="mb-0">Sector F-6/3 · Margalla Hills</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTopBtn" class="btn btn-forest back-to-top" type="button" aria-label="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
